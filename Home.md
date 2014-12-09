@@ -1,7 +1,14 @@
-## Welcome to the IoT & Education Project Wiki!
+# **IoT & Education: A Global City Teams Challenge Project**
 
-A place to accumulate notes and links that may be helpful to people who are involved in this project.
+This is where we store source code and documents that project participants can use.
 
-### Links
+The GitHub site is broken down into two components:
+
+* [Code Repository](https://github.com/IoTDevLabs/iot-educ) - where source code is kept, such as Python programs and bash scripts
+* [Wiki Pages](https://github.com/IoTDevLabs/iot-educ/wiki/Home) - where descriptive information is kept, such as a list of reference books
+
+---
+
+## Wiki Pages
 
 * [List of books that may be helpful](https://github.com/IoTDevLabs/iot-educ/wiki/Books)
