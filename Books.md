@@ -17,6 +17,7 @@ Web ISBN-13: 978-1-84969-663-0
 Print ISBN-13: 978-1-4493-6522-6
 
 ---
+
 ## BeagleBone Black
 
 **Programming the BeagleBone Black: Getting Started with JavaScript and BoneScript**
@@ -24,6 +25,7 @@ Print ISBN-13: 978-0-07-183212-0
 Web ISBN-13: 978-0-07-183213-7
 
 ---
+
 ## Sensors
 
 **Getting Started with Sensors**
