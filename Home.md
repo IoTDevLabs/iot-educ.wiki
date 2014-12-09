@@ -11,4 +11,4 @@ The GitHub site is broken down into two components:
 
 ## Wiki Pages
 
-* [List of books that may be helpful](https://github.com/IoTDevLabs/iot-educ/wiki/Books)
+* [Books](https://github.com/IoTDevLabs/iot-educ/wiki/Books) - a list of books that may be helpful
