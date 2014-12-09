@@ -16,15 +16,11 @@ Web ISBN-13: 978-1-84969-663-0
 **[Raspberry Pi Cookbook](http://bit.ly/1wbRD46)**
 Print ISBN-13: 978-1-4493-6522-6
 
----
-
 ### BeagleBone Black
 
 **[Programming the BeagleBone Black: Getting Started with JavaScript and BoneScript](http://bit.ly/1wbQWbc)**
 Print ISBN-13: 978-0-07-183212-0
 Web ISBN-13: 978-0-07-183213-7
-
----
 
 ### Sensors
 
@@ -33,3 +29,11 @@ Print ISBN-13: 978-1-4493-6708-4
 
 **[Make: Sensors](http://bit.ly/1yyy709)**
 Print ISBN-13: 978-1-4493-6810-4
+
+### Python
+
+**[Introducing Python](http://bit.ly/1k38NsC)**
+Print ISBN-13: 978-1-4493-5936-2
+
+**[Learning Python, 5th Edition](http://bit.ly/1lX74pR)**
+Print ISBN-13: 978-1-4493-5573-9
