@@ -11,6 +11,15 @@ The GitHub site is broken down into two components:
 
 ## Wiki Pages
 
+### Project Description
+
+* [Project Description](https://github.com/IoTDevLabs/iot-educ/wiki/Project-Description)
+
+### Hardware/Software Info
+
 * [Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Raspberry-Pi) - information about Raspberry Pi
 * [BeagleBone Black](https://github.com/IoTDevLabs/iot-educ/wiki/BeagleBone-Black) - information about BeagleBone Black
+
+### Books
+
 * [Books](https://github.com/IoTDevLabs/iot-educ/wiki/Books) - a list of books that may be helpful
