@@ -2,7 +2,7 @@
 
 The Raspberry Pi is a low-cost single board computer that runs the Linux operating system. Sometimes you'll see it referred to by its shorter name "Pi" or "RPi."
 
-There are four basic models of the Raspberry Pi. Models "A+" and "B+" are newer versions that have 40 input/output pins, while models "A" and "B" are the original versions that have 26 input/output pins. The amount of RAM memory and the presence of an Ethernet jack differs between the A/A+ and B/B+ models.
+There are four basic models of the Raspberry Pi. Models "A+" and "B+" are newer versions that have 40 input/output pins, while models "A" and "B" are the original versions with 26 input/output pins. The amount of RAM memory and the presence of an Ethernet jack differs between the A/A+ and B/B+ models.
 
 Much has been written about the Pi and you'll find a set of resource links below.
 
