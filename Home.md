@@ -28,3 +28,9 @@ The GitHub site is broken down into two components:
 ### Books
 
 * [Books](https://github.com/IoTDevLabs/iot-educ/wiki/Books) - a list of books that may be helpful
+
+### Safari for Schools
+
+Safari for Schools provides a collection of online technology books that is available for free to K-12 students.
+
+* [Safari for Schools](https://schools.safaribooksonline.com/)
