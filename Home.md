@@ -18,6 +18,7 @@ The GitHub site is broken down into two components:
 ### IoT Dev Kit Templates
 
 * [Raspberry Pi IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#raspberry-pi-iot-dev-kit)
+* [BeagleBone Black IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#beaglebone-black-iot-dev-kit)
 
 ### Hardware/Software Info
 
