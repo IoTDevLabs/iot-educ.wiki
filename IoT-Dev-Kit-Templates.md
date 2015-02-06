@@ -7,7 +7,7 @@ Note: There are several Raspberry Pi models that will work. At this time our rec
 * Raspberry Pi Model B+
 * Raspberry Pi Power Supply, Micro USB, 5VDC / 2A
 * 8GB Micro USB Card for Raspberry Pi (with or without NOOBS operating system loader installed)
-* Ethernet LAN cable for connecting to your Internet-accessible LAN
+* Ethernet LAN cable for connecting your Pi to an Internet-accessible LAN
 * GrovePi+ Starter Kit for Raspberry Pi
 
 This is the bare minimum configuration. You would log into each Pi using either Telnet or ssh from another computer on the same network. You have to figure out what IP address is assigned to each Pi in your LAN network and this can sometimes be tricky.
