@@ -17,7 +17,7 @@ The GitHub site is broken down into two components:
 
 ### IoT Dev Kit Templates
 
-* [Raspberry Pi IoT Dev Kit]()
+* [Raspberry Pi IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates)
 
 ### Hardware/Software Info
 
