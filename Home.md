@@ -31,6 +31,6 @@ The GitHub site is broken down into two components:
 
 ### Safari for Schools
 
-Safari for Schools provides a collection of online technology books that is available for free to K-12 students.
+Safari for Schools provides a collection of online technology books that are available for free to K-12 students.
 
 * [Safari for Schools](https://schools.safaribooksonline.com/)
