@@ -5,7 +5,7 @@
 Note: There are several Raspberry Pi models that will work. At this time our recommended version is Model B+. One Raspberry Pi IoT Dev Kit is made up of quantity 1 of each component listed below. Multiply each component count by whatever number of dev kits you need, e.g. 3 dev kits would require 3 of each component.
 
 * Raspberry Pi Model B+
-* Raspberry Pi Power Supply, Micro USB, 5VDC / 2A
+* Raspberry Pi Power Supply, 5VDC / 2A (2000mA), Micro USB
 * 8GB Micro USB Card for Raspberry Pi (with or without NOOBS operating system loader installed)
 * Ethernet LAN cable for connecting your Pi to an Internet-accessible LAN
 * GrovePi+ Starter Kit for Raspberry Pi
@@ -15,3 +15,10 @@ This is the bare minimum configuration. You would log into each Pi using either 
 The Raspberry Pi can also be connected directly to an HDMI computer monitor and a USB keyboard. In this configuration you log into the Pi directly using the attached keyboard and monitor. It has the disadvantage that you need a separate keyboard and monitor for each Pi, but it is a simpler setup than logging in over the network.
 
 A Linux operating needs to be installed and configured on the Pi before it will be usable. We usually use Raspbian.
+
+## BeagleBone Black IoT Dev Kit
+
+* BeagleBone Black (Rev C)
+* BeagleBone Black Power Supply, 5VDC / 2A (2000mA), Round barrel connector
+* Grove Cape for BeagleBone Series
+* Grove sensors, actuators and cables (there is not currently a starter kit configuration for this)
