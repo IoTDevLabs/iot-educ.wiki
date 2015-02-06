@@ -10,7 +10,7 @@ There are five basic models of the Raspberry Pi:
 * Model B+
 * Raspberry Pi 2
 
-Models "A+" and "B+" are newer versions that have 40 input/output pins, while models "A" and "B" are the original versions with 26 input/output pins. The amount of RAM memory and the presence of an Ethernet jack differs between the A/A+ and B/B+ models. The Raspberry Pi 2 is the newest model with and even faster CPU and even more RAM.
+Models "A+" and "B+" are newer versions that have 40 input/output pins, while models "A" and "B" are the original versions with 26 input/output pins. The amount of RAM memory and the presence of an Ethernet jack differs between the A/A+ and B/B+ models. The Raspberry Pi 2 is the newest model with an even faster CPU and even more RAM.
 
 Much has been written about the Pi and you'll find a set of resource links below.
 
