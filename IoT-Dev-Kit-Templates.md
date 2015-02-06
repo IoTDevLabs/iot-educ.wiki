@@ -14,4 +14,4 @@ This is the bare minimum configuration. You would log into each Pi using either 
 
 The Raspberry Pi can also be connected directly to an HDMI computer monitor and a USB keyboard. In this configuration you log into the Pi directly using the attached keyboard and monitor. It has the disadvantage that you need a separate keyboard and monitor for each Pi, but it is a simpler setup than logging in over the network.
 
-A Linux operating needs to be installed and configured on the Pi before it will be usable. We are working with Raspbian.
+A Linux operating needs to be installed and configured on the Pi before it will be usable. We usually use Raspbian.
