@@ -15,6 +15,10 @@ The GitHub site is broken down into two components:
 
 * [Project Description](https://github.com/IoTDevLabs/iot-educ/wiki/Project-Description)
 
+### IoT Dev Kit Templates
+
+* [Raspberry Pi IoT Dev Kit]()
+
 ### Hardware/Software Info
 
 * [Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Raspberry-Pi) - information about Raspberry Pi
