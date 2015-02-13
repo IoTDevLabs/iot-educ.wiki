@@ -37,13 +37,13 @@ Safari for Schools provides a collection of online technology books that are ava
 
 ### Tmux Info
 
-'tmux' is program that's available for Linux, Mac and PC. It gives you an easy way to have multiple terminal sessions over a single login session to a Raspberry Pi, BeagleBone Black, or other device. It also provides an easy way to leave programs running when you log off and be able to easily get back to them next time you log in.
+'tmux' is program that's available for Linux. It gives you an easy way to have multiple terminal sessions over a single login session to a Raspberry Pi, BeagleBone Black, or other device. It also provides an easy way to leave programs running when you log off and be able to easily get back to them next time you log in.
 
 Here are some useful guides for tmux:
 
 * [tmux shortcuts & cheatsheet](https://gist.github.com/MohamedAlaa/2961058)
 * [Tmux: A Simple Start](http://www.sitepoint.com/tmux-a-simple-start/)
 
-Installing tmux on Linux:
+Installing tmux on Raspberry Pi or BeagleBone Black:
 
 `$ sudo apt-get install tmux`
