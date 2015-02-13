@@ -34,3 +34,16 @@ The GitHub site is broken down into two components:
 Safari for Schools provides a collection of online technology books that are available for free to K-12 students.
 
 * [Safari for Schools](https://schools.safaribooksonline.com/)
+
+### Tmux Info
+
+'tmux' is program that's available for Linux, Mac and PC. It gives you an easy way to have multiple terminal sessions over a single login session to a Raspberry Pi, BeagleBone Black, or other device. It also provides an easy way to leave programs running when you log off and be able to easily get back to them next time you log in.
+
+Here are some useful guides for tmux:
+
+* [tmux shortcuts & cheatsheet](https://gist.github.com/MohamedAlaa/2961058)
+* [Tmux: A Simple Start](http://www.sitepoint.com/tmux-a-simple-start/)
+
+Installing tmux on Linux:
+
+`$ sudo apt-get install tmux`
