@@ -21,6 +21,7 @@ Much has been written about the Pi and you'll find a set of resource links below
 * **[Raspberry Pi Information Wiki](http://www.elinux.org/RPi_Hub)**
 * **[Raspberry Pi Hardware Details](http://www.elinux.org/RPi_Hardware)**
 * **[Wiring Pi](http://wiringpi.com/)** - contains a useful command-line utility for manipulating Pi input/output hardware
+* **[Raspberry Pi Tutorials & Guides from Adafruit](https://learn.adafruit.com/category/raspberry-pi)** - collection of guides, how-to's, and example projects
 
 ## Books
 
