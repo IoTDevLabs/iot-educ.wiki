@@ -19,11 +19,13 @@ The GitHub site is broken down into two components:
 
 * [Raspberry Pi IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#raspberry-pi-iot-dev-kit)
 * [BeagleBone Black IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#beaglebone-black-iot-dev-kit)
+* [Intel Galileo IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#intel-galileo-iot-dev-kit)
 
 ### Hardware/Software Info
 
 * [Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Raspberry-Pi) - information about Raspberry Pi
 * [BeagleBone Black](https://github.com/IoTDevLabs/iot-educ/wiki/BeagleBone-Black) - information about BeagleBone Black
+* [Intel Galileo](https://github.com/IoTDevLabs/iot-educ/wiki/Intel-Galileo) - information about Galileo
 
 ### Books
 
