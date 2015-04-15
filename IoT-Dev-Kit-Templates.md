@@ -16,6 +16,30 @@ The Raspberry Pi can also be connected directly to an HDMI computer monitor and 
 
 A Linux operating needs to be installed and configured on the Pi before it will be usable. We usually use Raspbian.
 
+## Intel Galileo IoT Dev Kit
+
+* **Intel Galileo Board Gen 2**, which includes:
+ * Galileo Gen 2 board
+ * Wall power supply
+* **Grove - Starter Kit Plus - Intel IoT Edition**, which includes:
+ * Micro SD card
+ * Micro-USB cable
+ * Ethernet LAN cable
+ * USB-to-UART (FTDI) serial cable
+ * Grove Shield for Galileo
+ * Grove - Buzzer
+ * Grove - Sound Sensor
+ * Grove - Touch Sensor
+ * Grove - Temperature Sensor
+ * Grove - Light Sensor
+ * Grove - Rotary Angle Encoder
+ * Grove - Pushbutton
+ * Grove - LED
+ * Grove - Relay
+ * Grove - LCD RGB Display, 16x2 line
+ * Grove - Servo Motor
+ * Grove Cables
+
 ## BeagleBone Black IoT Dev Kit
 
 * BeagleBone Black (Rev C)
