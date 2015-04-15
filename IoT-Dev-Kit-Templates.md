@@ -1,5 +1,7 @@
 # IoT Dev Kit Templates
 
+Three types depending on what kind of hardware you have.
+
 ## Raspberry Pi IoT Dev Kit
 
 Note: There are several Raspberry Pi models that will work. At this time our recommended version is Model B+. One Raspberry Pi IoT Dev Kit is made up of quantity 1 of each component listed below. Multiply each component count by whatever number of dev kits you need, e.g. 3 dev kits would require 3 of each component.
@@ -29,6 +31,8 @@ The Raspberry Pi can also be connected directly to an HDMI computer monitor and 
 A Linux operating needs to be installed and configured on the Pi before it will be usable. We usually use Raspbian.
 
 ## Intel Galileo IoT Dev Kit
+
+One Galileo IoT Dev Kit is made up of quantity 1 of each component listed below. Multiply each component count by whatever number of dev kits you need, e.g. 3 dev kits would require 3 of each component.
 
 * **Intel Galileo Board Gen 2**, which includes:
  * Galileo Gen 2 board
