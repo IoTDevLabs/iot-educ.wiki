@@ -4,11 +4,23 @@
 
 Note: There are several Raspberry Pi models that will work. At this time our recommended version is Model B+. One Raspberry Pi IoT Dev Kit is made up of quantity 1 of each component listed below. Multiply each component count by whatever number of dev kits you need, e.g. 3 dev kits would require 3 of each component.
 
-* Raspberry Pi Model B+
-* Raspberry Pi Power Supply, 5VDC / 2A (2000mA), Micro USB
-* 8GB Micro USB Card for Raspberry Pi (with or without NOOBS operating system loader installed)
-* Ethernet LAN cable for connecting your Pi to an Internet-accessible LAN
-* GrovePi+ Starter Kit for Raspberry Pi
+* **Raspberry Pi Model B+ or Raspberry Pi 2**
+* **Raspberry Pi Power Supply, 5VDC / 2A (2000mA), Micro USB**
+* **8GB Micro USB Card for Raspberry Pi** (with or without NOOBS operating system loader installed)
+* **Ethernet LAN cable** for connecting your Pi to an Internet-accessible LAN
+* **GrovePi+ Starter Kit for Raspberry Pi**, which includes:
+ * GrovePi+ Shield for Raspberry Pi
+ * Grove - Buzzer
+ * Grove - Sound Sensor
+ * Grove - Temperature & Humidity Sensor
+ * Grove - Light Sensor
+ * Grove - Rotary Angle Encoder
+ * Grove - Button
+ * Grove - Red, Green and Blue LEDs
+ * Grove - Relay
+ * Grove - LCD RGB Display, 16x2 line
+ * Grove - Ultrasonic Ranger
+ * Grove Cables
 
 This is the bare minimum configuration. You would log into each Pi using either Telnet or ssh from another computer on the same network. You have to figure out what IP address is assigned to each Pi in your LAN network (e.g. via DHCP) and this can sometimes be tricky.
 
@@ -33,7 +45,7 @@ A Linux operating needs to be installed and configured on the Pi before it will 
  * Grove - Temperature Sensor
  * Grove - Light Sensor
  * Grove - Rotary Angle Encoder
- * Grove - Pushbutton
+ * Grove - Button
  * Grove - LED
  * Grove - Relay
  * Grove - LCD RGB Display, 16x2 line
