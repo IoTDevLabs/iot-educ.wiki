@@ -26,7 +26,7 @@ The GitHub site is broken down into two components:
 We're formulating sensor design patterns for specific types of applications. Each design pattern describes a particular set of sensors that can be used as a blueprint for building specific sensor applications.
 
 * Basic Temperature Station
-* Agriculture Monitoring Station
+* [Agriculture Monitoring Station](https://github.com/IoTDevLabs/iot-educ/wiki/Agriculture-Monitoring-Station)
 
 ### Hardware/Software Info
 
