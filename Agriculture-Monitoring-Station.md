@@ -13,9 +13,9 @@ This is a blueprint for building an Agriculture Monitoring Station that measures
 
 ## Sensors
 
-* [Grove - Temperature and Humidity Sensor Pro](http://www.seeedstudio.com/depot/grove-temperaturehumidity-sensor-pro-p-838.html) (includes cable)
-* [Grove - Moisture Sensor](http://www.seeedstudio.com/depot/grove-moisture-sensor-p-955.html) (includes cable)
-* [Grove - Digital Light Sensor](http://www.seeedstudio.com/depot/Grove-Digital-Light-Sensor-p-1281.html) (includes cable)
+* [Grove Temperature and Humidity Sensor Pro](http://www.seeedstudio.com/depot/grove-temperaturehumidity-sensor-pro-p-838.html) (includes cable)
+* [Grove Moisture Sensor](http://www.seeedstudio.com/depot/grove-moisture-sensor-p-955.html) (includes cable)
+* [Grove Digital Light Sensor](http://www.seeedstudio.com/depot/Grove-Digital-Light-Sensor-p-1281.html) (includes cable)
 
 ## Hardware Assembly Instructions
 
