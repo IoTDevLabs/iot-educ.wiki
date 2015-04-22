@@ -1,6 +1,6 @@
 # Agriculture Monitoring Station
 
-This is a blueprint for building an Agriculture Monitoring Station that measures temperature, humidity, soil moisture, and light levels in both the visible and infrared spectrum. It can be used for building different combinations of sensing applications that collect agriculture-related measurement data.
+This is a blueprint for building an Agriculture Monitoring Station that measures temperature, humidity, soil moisture, and light levels in both the visible and infrared spectrum.
 
 *All quantities are 1 unless otherwise noted.*
 
