@@ -21,6 +21,13 @@ The GitHub site is broken down into two components:
 * [BeagleBone Black IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#beaglebone-black-iot-dev-kit)
 * [Intel Galileo IoT Dev Kit](https://github.com/IoTDevLabs/iot-educ/wiki/IoT-Dev-Kit-Templates#intel-galileo-iot-dev-kit)
 
+### IoT Sensor Design Templates
+
+We're formulating sensor design patterns for specific types of applications. Each design pattern describes a particular set of sensors that can be used as a blueprint for building specific sensor applications.
+
+* Basic Temperature Station
+* Agriculture Monitoring Station
+
 ### Hardware/Software Info
 
 * [Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Raspberry-Pi) - information about Raspberry Pi
