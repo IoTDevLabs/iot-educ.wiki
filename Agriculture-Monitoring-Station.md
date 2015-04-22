@@ -20,9 +20,9 @@ This is a blueprint for building an Agriculture Monitoring Station that measures
 ## Hardware Assembly Instructions
 
 1. Connect Grove Base Shield V2 to Intel Galileo board.
-1. Connect Grove - Temperature and Humidity Sensor Pro to Port XX on Grove Base Shield V2 using the included cable.
-1. Connect Grove - Moister Sensor to Port XX on Grove Base Shield V2 using the included cable.
-1. Connect Grove - Digital Light Sensor to Port XX on Grove Base Shield V2 using the included cable.
+1. Connect Grove Temperature and Humidity Sensor Pro to Port XX on Grove Base Shield V2 using the included cable.
+1. Connect Grove Moisture Sensor to Port XX on Grove Base Shield V2 using the included cable.
+1. Connect Grove Digital Light Sensor to Port XX on Grove Base Shield V2 using the included cable.
 
 (add instructions for connecting power and network)
 
