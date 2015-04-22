@@ -1,5 +1,7 @@
 # Agriculture Monitoring Station
-## Intel Galileo Version
+
+This is a blueprint for building an Agriculture Monitoring Station that measures temperature, humidity, soil moisture, and light levels in both the visible and infrared spectrum. I can be used for building different combinations of sensing applications that collect agriculture-related measurement data that can be further analyzed.
+
 *All quantities are 1 unless otherwise noted.*
 
 ## Base Hardware & Software
