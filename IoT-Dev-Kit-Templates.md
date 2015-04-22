@@ -8,7 +8,7 @@ Note: There are several Raspberry Pi models that will work. At this time our rec
 
 * **Raspberry Pi Model B+ or Raspberry Pi 2**
 * **Raspberry Pi Power Supply, 5VDC / 2A (2000mA), Micro USB**
-* **8GB MicroSD Card for Raspberry Pi** (with or without NOOBS operating system loader installed)
+* **8GB Micro SD Card for Raspberry Pi** (with or without NOOBS operating system loader installed)
 * **Ethernet LAN cable** for connecting your Pi to an Internet-accessible LAN
 * **GrovePi+ Starter Kit for Raspberry Pi**, which includes:
  * GrovePi+ Shield for Raspberry Pi
