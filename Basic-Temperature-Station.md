@@ -14,7 +14,7 @@ This is a blueprint for building a Basic Temperature Station that measures tempe
 
 ## Sensors
 
-[Grove - Temperature and Humidity Sensor Pro](http://www.seeedstudio.com/depot/grove-temperaturehumidity-sensor-pro-p-838.html) (includes cable)
+* [Grove Temperature and Humidity Sensor Pro](http://www.seeedstudio.com/depot/grove-temperaturehumidity-sensor-pro-p-838.html) (includes cable)
 
 ## Hardware Assembly Instructions
 
