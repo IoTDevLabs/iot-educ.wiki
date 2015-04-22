@@ -9,6 +9,8 @@ This is a blueprint for building an Agriculture Monitoring Station that measures
 * [Intel Galieo Gen2](http://www.intel.com/content/www/us/en/do-it-yourself/galileo-maker-quark-board.html)
 * [Grove Base Shield V2](http://www.seeedstudio.com/depot/Base-Shield-V2-p-1378.html)
 
+(add base software environment)
+
 ## Sensors
 
 * [Grove - Temperature and Humidity Sensor Pro](http://www.seeedstudio.com/depot/grove-temperaturehumidity-sensor-pro-p-838.html) (includes cable)
