@@ -5,7 +5,6 @@
 **[Raspberry Pi User Guide, 3rd Edition](http://bit.ly/1INSpvB)**
 Print ISBN-13: 978-1-118-92166-1
 
-http://bit.ly/1INSpvB
 **[Getting Started with Raspberry Pi, 2nd Edition](http://bit.ly/1wHtqVA)**
 Print ISBN-13: 978-1-4571-8612-7
 
