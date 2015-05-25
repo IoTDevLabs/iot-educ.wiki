@@ -8,5 +8,5 @@ The Galileo board can be programmed in several languages including C/C++, Node.j
 
 * **[Intel Galileo Home Page](http://www.intel.com/content/www/us/en/do-it-yourself/galileo-maker-quark-board.html)** - home page for the Galileo, with learning center, downloads & documentation, project gallery, and support forums
 
-* **[Getting Started With Galileo](https://software.intel.com/en-us/iot/library/galileo-getting-started)** - setting up your new board and installing the software.
+* **[Getting Started With Galileo](https://software.intel.com/en-us/iot/library/galileo-getting-started)** - setting up your new board and installing the software
 
