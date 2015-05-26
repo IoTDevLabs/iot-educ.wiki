@@ -6,8 +6,10 @@ This is a blueprint for building an Agriculture Monitoring Station that measures
 
 ## Base Hardware & Software
 
-* [Intel Galieo Gen2](http://www.intel.com/content/www/us/en/do-it-yourself/galileo-maker-quark-board.html)
+* [Intel Galileo Gen2](http://www.intel.com/content/www/us/en/do-it-yourself/galileo-maker-quark-board.html)
 * [Grove Base Shield V2](http://www.seeedstudio.com/depot/Base-Shield-V2-p-1378.html)
+
+Note: Intel Edison may be substituted for Galileo Gen 2.
 
 (add base software environment)
 
