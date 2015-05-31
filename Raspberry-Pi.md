@@ -23,6 +23,14 @@ Much has been written about the Pi and you'll find a set of resource links below
 * **[Wiring Pi](http://wiringpi.com/)** - contains a useful command-line utility for manipulating Pi input/output hardware
 * **[Raspberry Pi Tutorials & Guides from Adafruit](https://learn.adafruit.com/category/raspberry-pi)** - collection of guides, how-to's, and example projects
 
+## Getting Started Guides
+
+Here are some guides that have been put together by the IoT & Education project team.
+
+* **[Getting Started With Raspberry Pi B+ on Windows](https://github.com/IoTDevLabs/iot-educ/blob/gh-pages/content/Getting%20Started%20with%20Raspberry_Pi_B%2B%20on%20Windows.pdf)**
+* **[Getting Started With Raspberry Pi B+ on Mac](https://github.com/IoTDevLabs/iot-educ/blob/gh-pages/content/Getting%20Started%20with%20Raspberry_Pi_B%2B%20on%20Mac.pdf)**
+* **[Connecting Sensors to your Raspberry Pi B+](https://github.com/IoTDevLabs/iot-educ/blob/gh-pages/content/Connecting%20Sensors%20to%20your%20Raspberry_Pi_B%2B.pdf)**
+
 ## Books
 
 * **[Getting Started with Raspberry Pi, 2nd Edition](http://bit.ly/1wHtqVA)**
