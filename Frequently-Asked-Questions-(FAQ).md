@@ -8,7 +8,9 @@ If you want to get some students working on this, and you're planning to do it i
 
 ### Is there money available for my school to participate?
 
-At this time the answer is no. Schools buy their own hardware materials based on our recommendations, or a team partner or parent may donate materials for your students to use. The software and documentation we're creating is free for everyone to use and is distributed through GitHub. GitHub is a "social coding" site that is used for groups of people to collaborate and share programs and documentation.
+At this time the answer is no. Schools buy their own hardware materials based on our recommendations, or a team partner or parent may donate materials for your students to use. In some cases you may already have some of the components you'll need (e.g. some Raspberry Pies).
+
+The software and documentation we're creating is free for everyone to use and is distributed through GitHub. GitHub is a "social coding" site that is used for groups of people to collaborate and share programs and documentation.
 
 ### What costs are involved?
 
