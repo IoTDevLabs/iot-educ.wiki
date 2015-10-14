@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+## Bringing Internet of Things Know-How to High School Students
+
 ### How do I participate in this project?
 
 This project is a "grass-roots" initiative that doesn't require a formal process for you and your students to get involved.
