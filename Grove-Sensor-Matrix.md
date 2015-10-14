@@ -1,4 +1,6 @@
-**This table lists the capabilities of various Grove sensors.**
+# Grove Sensor Matrix
+
+Grove is a system of modular sensors and actuators made by [Seeed](http://www.seeedstudio.com/depot/). They have a common cabling system with keyed connectors that help minimize damage to components due to incorrect connections. The Grove components can connect to Raspberry Pi, BeagleBone, Intel Galileo/Edison, Arduino, Particle Photon/Core and other processing boards.
 
 ### Temperature, Humidity, Pressure, Altitude Sensors
 
