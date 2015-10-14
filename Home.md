@@ -28,6 +28,12 @@ We're formulating sensor design patterns for specific types of applications. Eac
 * [Basic Temperature Station](https://github.com/IoTDevLabs/iot-educ/wiki/Basic-Temperature-Station)
 * [Agriculture Monitoring Station](https://github.com/IoTDevLabs/iot-educ/wiki/Agriculture-Monitoring-Station)
 
+### Grove Sensor Matrix
+
+This is a matrix of different types of sensors and actuators that are part of the Grove ecosystem.
+
+* [Grove Sensor Matrix](https://github.com/IoTDevLabs/iot-educ/wiki/Grove-Sensor-Matrix)
+
 ### Hardware/Software Info
 
 * [Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Raspberry-Pi) - information about Raspberry Pi
