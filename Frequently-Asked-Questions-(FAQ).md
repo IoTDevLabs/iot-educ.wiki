@@ -18,7 +18,7 @@ The primary costs are the cost of components such as Raspberry Pies, some sensor
 
 ### What kind of computers do I need?
 
-You should be able to use either Windows PCs or Mac.
+You should be able to use either Windows PC or Mac desktops or laptops.
 
 ### What kind of Internet connection do I need?
 
