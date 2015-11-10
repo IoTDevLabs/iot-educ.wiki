@@ -168,7 +168,7 @@ This optional step updates the firmware in your Raspberry Pi. The firmware is lo
 
 ***
 
-### 8. Enable Raspberry Pi I2C Ports
+### 8. Enable Raspberry Pi I2C Buss
 
 This step enables the I2C bus on the Pi, which is used to connect to external sensors. I2C is a type of data communications interface that the Pi uses to talk to attached sensors.
 
