@@ -14,6 +14,10 @@ Models "A+" and "B+" are newer versions that have 40 input/output pins, while mo
 
 Much has been written about the Pi and you'll find a set of resource links below.
 
+## Got a Brand New Raspberry Pi?
+
+See our [Step by Step: Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Step-by-Step:--Raspberry-Pi) page.
+
 ## Useful Links
 
 * **[Raspberry Pi Foundation](http://www.raspberrypi.org/)**
@@ -27,6 +31,7 @@ Much has been written about the Pi and you'll find a set of resource links below
 
 Here are some guides that have been put together by the IoT & Education project team.
 
+* **[Step by Step: Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Step-by-Step:--Raspberry-Pi)**
 * **[Getting Started With Raspberry Pi B+ on Windows](https://github.com/IoTDevLabs/iot-educ/blob/gh-pages/content/Getting%20Started%20with%20Raspberry_Pi_B%2B%20on%20Windows.pdf)**
 * **[Getting Started With Raspberry Pi B+ on Mac](https://github.com/IoTDevLabs/iot-educ/blob/gh-pages/content/Getting%20Started%20with%20Raspberry_Pi_B%2B%20on%20Mac.pdf)**
 * **[Connecting Sensors to your Raspberry Pi B+](https://github.com/IoTDevLabs/iot-educ/blob/gh-pages/content/Connecting%20Sensors%20to%20your%20Raspberry_Pi_B%2B.pdf)**
