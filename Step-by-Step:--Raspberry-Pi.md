@@ -173,6 +173,7 @@ This optional step updates the firmware in your Raspberry Pi. The firmware is lo
 This step enables the I2C bus on the Pi, which is used to connect to external sensors. I2C is a type of data communications interface that the Pi uses to talk to attached sensors.
 
 1. Log into the Pi.
+1. `sudo apt-get install i2c-tools`
 1. `sudo raspi-config`
 1. Select Advanced Options and then press Enter
 1. Select I2C and press Enter
