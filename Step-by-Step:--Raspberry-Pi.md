@@ -183,6 +183,8 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 1. Press Tab to select <Finish> and then press Enter
 1. At the "Would you like to reboot now?" prompt select <Yes> and then press Enter. Your Pi will automatically reboot.
 
+***
+
 ### 9. Set up Python Tools
 
 1. Log into your Pi.
@@ -192,6 +194,8 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 1. At the command prompt:
     * `sudo apt-get install python-pip`
         * Answer Y at the "Do you want to continue [Y/n]?" prompt
+
+***
 
 ### 10. Load the IoT & Education Source Code
 
@@ -215,20 +219,33 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 1. Install the supporting Python packages by typing this command (be sure to include the period at the beginning):
     * `./install-python-packages.sh`
 
-### 11. Run Your First IoT & Education Program
+***
+
+### 11. Run Your First IoT & Education Programs
 
 1. Log into your Pi.
 1. Change to the program source code directory using this command:
     * `cd /home/pi/iot-educ/rpi`
+1. Run the program that reads and displays your Pi's CPU temperature:
+    * `python read-cpu-temp.py`
+    * You should see the temperature displayed in both C and F
 1. Run the program that continuously reads the Pi's CPU temperature and writes it to Pi Land:
     * `python cpu-temp-piland.py`
-    * The default room number where your temperature is written is Room 404. Other people may be using the same room, so you may want to pick a different room number that no-one is using.
+    * The default room number where your temperature is written is coded in the program as Room 404. Other people may be using that same room, so you may want to pick a different room number that no-one is using. You can easily change the room number by editing the program and changing the 'room' variable to a different room number, e.g. 414, 424, 474, etc.
     * When the program is running, you should see a line of text something like this each time another measurement is taken:
         * `http://piland.socialdevices.io/404/write/1?name=Pi+CPU+Temp&value=36.318+C`
-1. You can view your live data by web browsing to Pi Land room 404, which is at the following URL:
+1. You can view your live data by web browsing to Pi Land room 404 (or the room you changed to) which is at the following URL:
     * [http://piland.socialdevices.io/404/display](http://piland.socialdevices.io/404/display)
+    * Jump to a different room number by entering the room number towards the top of the page and then press the "Go to Room Number" green button.
 1. Remember that other people might be using the same room number, so you may see other data in the room. You can easily change the room number and data slot number by editing the cpu-temp-piland.py program source code and changing the `room` and/or `slot` variables (around 1/3 down from the top of the file) to different numbers.
-1. If you blow on the Raspberry Pi you may be able to make it get a little hotter or colder and see the temperature change. This example program uses the temperature sensor that's built into the Raspberry Pi's CPU chip. It's not very useful for real-world temperature sensing but it does offer an easy way to get your first program running and connected to the Pi Land data exchange dashboard.
+1. If you blow on the Raspberry Pi you may be able to make it a little hotter or colder and see the temperature change. This example program uses the temperature sensor that's built into the Raspberry Pi's CPU chip. It's not very useful for real-world temperature sensing but it does offer an easy way to get your first program running and connected to the Pi Land data exchange dashboard.
+
+***
+
+To be added:
+
+* Set up Grove Pi
+* Add DHT temperature & humidity sensor
 
 
 
