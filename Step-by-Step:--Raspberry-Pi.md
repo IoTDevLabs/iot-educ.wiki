@@ -314,7 +314,29 @@ The current GrovePi installation programs assume you're installing under /home/p
 
 ***
 
-### 13. Interface Grove Button to Pi Land
+### 13. (optional) Update the GrovePi+ Firmware
+
+This is an optional step that will update your GrovePi+ firmware to the latest available version.
+
+1. Make sure the GrovePi+ board has been previously installed and tested.
+1. Disconnect all sensor and actuator components from the GrovePi+ board (leave the board attached to the Pi).
+1. Power up the Pi with the GrovePi+ board in place.
+1. Log into your Pi.
+1. `cd /home/pi/Desktop/GrovePi`
+1. `sudo git fetch origin`
+1. `sudo git reset --hard`
+1. `sudo git merge origin/master`
+1. `cd /home/pi/Desktop/GrovePi/Firmware`
+1. `sudo chmod +x firmware_update.sh`
+1. `sudo ./firmware_update.sh`
+    * Press Y at the "Do you want to update the firmware? [y,n]" prompt
+    * Press Enter at the "Press any key to start firmware update" prompt
+1. The firmware update will proceed you'll see status messages as it progresses.
+1. If you see `avrdude: safemode: Fuses OK` followed by `avrdude done. Thank you.` at the very end then your firmware has been successfully updated.
+
+***
+
+### 14. Interface Grove Button to Pi Land
 
 This steps connects a push button to your Pi and interfaces your button presses with a Pi Land data room.
 
@@ -329,7 +351,7 @@ This steps connects a push button to your Pi and interfaces your button presses 
 
 ***
 
-### 14. Interface Grove DHT11 Temperature & Humidity Sensor to Pi Land
+### 15. Interface Grove DHT11 Temperature & Humidity Sensor to Pi Land
 
 1. Connect Grove DHT11 temperature & humidity sensor to port D8 on the GrovePi+ using a Grove cable.
 2. Log into your Pi.
