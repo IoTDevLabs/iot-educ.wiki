@@ -198,7 +198,7 @@ This is an optional step that will be automatically performed when you install t
 
 ***
 
-### 9. Set up Python Tools
+### 9. Set Up Python Tools
 
 1. Log into your Pi.
 1. Check your Python version:
