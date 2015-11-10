@@ -212,10 +212,12 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
     * `ls`
     * `cd rpi`
     * `ls`
-1. The `ls` commands lists the files in the current directory, so you can see what's there.
+1. The `ls` command lists the files in the current directory, so you can see what's there.
 1. Verify you're in the /home/pi/iot-educ/rpi directory by typing this command:
-    * `pwd` - it should display /home/pi/iot-educ/rpi
-    * If not, change into the right directory by using this command: `cd /home/pi/iot-educ/rpi`
+    * `pwd`
+        * Should display /home/pi/iot-educ/rpi
+    * If not, change into the right directory by using this command:
+        * `cd /home/pi/iot-educ/rpi`
 1. Install the supporting Python packages by typing this command (be sure to include the period at the beginning):
     * `./install-python-packages.sh`
 
@@ -237,6 +239,7 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 1. You can view your live data by web browsing to Pi Land room 404 (or the room you changed to) which is at the following URL:
     * [http://piland.socialdevices.io/404/display](http://piland.socialdevices.io/404/display)
     * Jump to a different room number by entering the room number towards the top of the page and then press the "Go to Room Number" green button.
+1. To stop the running program, press Control-C on the keyboard and it should terminate the program and return you to the command prompt.
 1. Remember that other people might be using the same room number, so you may see other data in the room. You can easily change the room number and data slot number by editing the cpu-temp-piland.py program source code and changing the `room` and/or `slot` variables (around 1/3 down from the top of the file) to different numbers.
 1. If you blow on the Raspberry Pi you may be able to make it a little hotter or colder and see the temperature change. This example program uses the temperature sensor that's built into the Raspberry Pi's CPU chip. It's not very useful for real-world temperature sensing but it does offer an easy way to get your first program running and connected to the Pi Land data exchange dashboard.
 
