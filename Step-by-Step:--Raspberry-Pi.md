@@ -1,6 +1,6 @@
 ## Step by Step: Raspberry Pi
 
-There are many different ways to set up and use a Raspberry Pi. This can make it sometimes confusing because there are so many options. The instructions below describe the typical things we do when preparing and using a Raspberry Pi for sensor applications.
+There are many different ways to set up and use a Raspberry Pi and it can be confusing because there are so many options. The instructions below describe the typical things we do when preparing and using a Raspberry Pi for sensor applications.
 
 Luckily these steps only have to be done once when first setting up a Raspberry Pi.
 
