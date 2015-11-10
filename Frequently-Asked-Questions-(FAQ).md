@@ -30,4 +30,7 @@ Generally what you'll need is a connection to the Internet through either WiFi o
 
 What you'll want to strive for is an "always on" connection to the Internet so that you can leave your sensor projects running all the time, sending data on a continual basis (e.g. once every 5 minutes, or once every 30 seconds, etc.) There is no hard and fast rule here, but one of the big learning aspects of this project is what it takes to get sensors connected to a network and transmitting data.
 
+### I've Got a Raspberry Pi, How Do I Get Started?
+
+See the [Step by Step: Raspberry Pi](https://github.com/IoTDevLabs/iot-educ/wiki/Step-by-Step:--Raspberry-Pi) page.
 
