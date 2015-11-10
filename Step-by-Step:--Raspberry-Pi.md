@@ -100,7 +100,7 @@ For the description below we'll use the first method: ssh over Ethernet or Wifi 
     * NOTICE: the software on this Raspberry Pi has not been fully configured. Please run 'sudo raspi-config'
     * pi@raspberrypi ~ $
 1. If you see the messages above then you've successfully logged into the Pi over the network. The text `pi@raspberrypi ~ $` is called the _Command Prompt_ and it means the operating system is waiting for you to type in a command.
-1. Display the hostname and IP address of your Pi using this command and make a note of it. It might change over time depending on your LAN networking environment, but it should generally be stable for the rest of today.
+1. Display the hostname and IP address of your Pi using thes commands and make a note of it. It might change over time depending on your LAN networking environment, but it should generally be stable for the rest of today.
     * `hostname`
     * `hostname -I`
 
