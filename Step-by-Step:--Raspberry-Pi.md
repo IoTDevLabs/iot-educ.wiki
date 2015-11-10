@@ -168,9 +168,11 @@ This optional step updates the firmware in your Raspberry Pi. The firmware is lo
 
 ***
 
-### 8. Enable Raspberry Pi I2C Bus
+### 8. (optional) Enable Raspberry Pi I2C Bus
 
 This step enables the I2C bus on the Pi, which is used to connect to external sensors. I2C is a type of data communications interface that the Pi uses to talk to attached sensors.
+
+This is an optional step that will be automatically performed when you install the GrovePi+ software. If you will be installing GrovePi+ you can skip this step.
 
 1. Log into the Pi.
 1. `sudo apt-get install i2c-tools python-smbus`
@@ -234,7 +236,9 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 
 ***
 
-### 11. Run Your First IoT & Education Programs
+### 11. Run Your First IoT & Education Program
+
+The IoT & Education programs are a series of software programs that interface with various sensors and actuators. The programs can easily be modified, combined and remixed in different ways for your own sensor designs. Many of the programs also interface with [Pi Land](http://piland.socialdevices.io/) which is a real-time data bulletin board where live sensor data can be posted and viewed through a web browser.
 
 1. Log into your Pi.
 1. Change to the program source code directory using this command:
@@ -256,14 +260,89 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 
 ***
 
+### 12. Add GrovePi+ Board and Software
+
+This step installs the GrovePi+ board which is what allows you to connect a variety of sensors and actuators to the Pi. Instructions are adapted from the [GrovePi+ setup instructions](http://www.dexterindustries.com/GrovePi/get-started-with-the-grovepi/setting-software/).
+
+The current GrovePi installation programs assume you're installing under /home/pi/Desktop directory and the instructions below follow that assumption.
+
+1. Log into your Pi.
+1. `pwd`
+    * Current directory should be /home/pi
+    * If not, change to your home directory with this command: `cd /home/pi`
+1. `mkdir Desktop`
+    * This creates a subdirectory named 'Desktop' if it doesn't already exist.
+1. `cd /home/pi/Desktop`
+1. `pwd`
+    * Current directory should show as /home/pi/Desktop
+1. `git clone https://github.com/DexterInd/GrovePi`
+1. `cd GrovePi/Script`
+1. `sudo chmod +x install.sh`
+1. `sudo ./install.sh`
+1. When you see "Press ENTER to begin... or ctrl+c to abort" press Enter to proceed.
+1. Enter Y at the "Do you want to continue [Y/n]?" prompt.
+1. A series of messages will be displayed as the installation proceeds.
+1. After the installation finishes the Pi will automatically reboot.
+1. Log into your Pi.
+1. Shut the Pi down gracefully by issuing this command:
+    * `sudo halt`
+1. Wait for the Pi's lights to stop blinking, which means it has stopped writing to the disk.
+1. Unplug the Pi power supply so the Pi is completely turned off.
+1. Install the GrovePi+ board by connecting it to the Raspberry Pi's GPIO header. Make sure the pins are aligned properly.
+1. Power on the Pi and wait until the lights stop blinking during boot-up.
+1. Log into your Pi.
+1. Issue the following command to verify the GrovePi+ is detected:
+    * `sudo i2cdetect -y 1` (that is the digit 1)
+1. You should see the following output. The 04 indicates the GrovePi+ is connected and responding.
+
+             0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+        00:          -- 04 -- -- -- -- -- -- -- -- -- -- -- 
+        10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+        20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+        30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+        40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+        50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+        60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+        70: -- -- -- -- -- -- -- --
+
+1. You can test the GrovePi+ using a Grove LED module:
+    * Connect Grove LED module (e.g. red or green) to port D4 on the GrovePi+ using a Grove cable.
+    * `cd /home/pi/Desktop/GrovePi/Software/Python
+    * `sudo python grove_led_blink.py`
+    * If the LED blinks on and off your GrovePi+ install installed and working.
+    * Press Control-C on the keyboard to stop the blink program.
+
+***
+
+### 13. Interface Grove Button to Pi Land
+
+This steps connects a push button to your Pi and interfaces your button presses with a Pi Land data room.
+
+1. Connect a Grove button to port D3 on the GrovePi+ using a Grove cable.
+1. Log into your Pi.
+1. `cd /home/pi/iot-educ/rpi`
+1. The program defaults are room 404 and slot 11. If you want to change these, edit the file `grove-button-piland.py` and change them to something different.
+1. `sudo python grove-button-piland.py`
+1. View the live data room by web browsing to [Pi Land Room 404](http://piland.socialdevices.io/404/display). If you changed your program to a different room then go to that room instead.
+1. Watch Slot 11 in the data room. When you press the button it should change to "on" and when you release the button it should change to "off".
+1. Press Control-C on the keyboard to stop the program.
+
+***
+
+### 14. Interface Grove DHT11 Temperature & Humidity Sensor to Pi Land
+
+1. Connect Grove DHT11 temperature & humidity sensor to port D8 on the GrovePi+ using a Grove cable.
+2. Log into your Pi.
+1. `cd /home/pi/iot-educ/rpi`
+1. The program defaults are room 404 and slots 24 and 25. If you want to change these, edit the file `grove-dht11-piland.py` and change them to something different.
+1. `sudo python grove-dht11-piland.py`
+1. View the live data room by web browsing to [Pi Land Room 404](http://piland.socialdevices.io/404/display). If you changed your program to a different room then go to that room instead.
+1. Watch Slots 24 and 25 in the data room. Temperature should be in slot 24 and humidity in slot 25.
+1. Blow on the DHT11 sensor and you should see the temperature and/or humidity rise and fall.
+1. Press Control-C on the keyboard to stop the program.
+
+***
+
 To be added:
 
-* Set up Grove Pi
-* Add DHT temperature & humidity sensor
-
-
-
-
-
-
-
+* Additional sensors and actuators
