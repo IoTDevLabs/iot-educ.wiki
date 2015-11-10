@@ -49,7 +49,7 @@ _**BE CAREFUL HERE! If you use the wrong disk number you could wipe out your ent
 
 ***
 
-### 3. Booting MicroSD Card on Raspberry Pi
+### 3. Boot MicroSD Card on Raspberry Pi
 
 This steps puts the MicroSD card you just prepared into the Raspberry Pi's memory card slot and powers up the Pi.
 
@@ -110,7 +110,7 @@ For the description below we'll use the first method: ssh over Ethernet or Wifi 
 
 ***
 
-### 5. Initial Configuration of Raspberry Pi
+### 5. Configure Raspberry Pi Base Settings
 
 This step sets up some initial configuration details and only needs to be done the first time you're setting up a fresh Pi.
 
@@ -139,7 +139,7 @@ When you enter commands, you should see a command prompt `pi@raspberrypi ~ $` on
 
 ***
 
-### 6. Update Operating System
+### 6. Update Raspbian Operating System
 
 The Raspbian operating system is periodically updated for bug fixes, security patches, and program enhancements. This step will apply the latest available updates to your Pi. You can perform this step periodically in the future as well, if you want to keep your Pi operating system software updated.
 
@@ -168,9 +168,9 @@ This optional step updates the firmware in your Raspberry Pi. The firmware is lo
 
 ***
 
-### 8. Enable I2C Ports
+### 8. Enable Raspberry Pi I2C Ports
 
-This step enables the I2C bus on the Pi, which is used to connect to external sensors.
+This step enables the I2C bus on the Pi, which is used to connect to external sensors. I2C is a type of data communications interface that the Pi uses to talk to attached sensors.
 
 1. Log into the Pi.
 1. `sudo raspi-config`
@@ -215,7 +215,20 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 1. Install the supporting Python packages by typing this command (be sure to include the period at the beginning):
     * `./install-python-packages.sh`
 
+### 11. Run Your First IoT & Education Program
 
+1. Log into your Pi.
+1. Change to the program source code directory using this command:
+    * `cd /home/pi/iot-educ/rpi`
+1. Run the program that continuously reads the Pi's CPU temperature and writes it to Pi Land:
+    * `python cpu-temp-piland.py`
+    * The default room number where your temperature is written is Room 404. Other people may be using the same room, so you may want to pick a different room number that no-one is using.
+    * When the program is running, you should see a line of text something like this each time another measurement is taken:
+        * `http://piland.socialdevices.io/404/write/1?name=Pi+CPU+Temp&value=36.318+C`
+1. You can view your live data by web browsing to Pi Land room 404, which is at the following URL:
+    * [http://piland.socialdevices.io/404/display](http://piland.socialdevices.io/404/display)
+1. Remember that other people might be using the same room number, so you may see other data in the room. You can easily change the room number and data slot number by editing the cpu-temp-piland.py program source code and changing the `room` and/or `slot` variables (around 1/3 down from the top of the file) to different numbers.
+1. If you blow on the Raspberry Pi you may be able to make it get a little hotter or colder and see the temperature change. This example program uses the temperature sensor that's built into the Raspberry Pi's CPU chip. It's not very useful for real-world temperature sensing but it does offer an easy way to get your first program running and connected to the Pi Land data exchange dashboard.
 
 
 
