@@ -122,9 +122,9 @@ When you enter commands, you should see a command prompt `pi@raspberrypi ~ $` on
 1. Use arrow keys to select Internationalisation Options and press Enter
     * Select Change Locale and then press Enter
     * You'll see a large pick list that is navigated using the up/down arrow keys
-    * Arrow down and eventually you should see a line with [*] showing: en_GB.UTF-8 UTF-8
+    * Arrow down and eventually you should see a line with `[*]` showing: en_GB.UTF-8 UTF-8
     * If you're in the US, use your down arrow key to put the cursor on en_US.UTF-8 UTF-8
-    * Press the Space Bar to make '*' appear next to en_US.UTF-8 UTF-8. Each time you press the Space Bar it will toggle the '*' on or off and you want it to be on.
+    * Press the Space Bar to make `[*]` appear next to en_US.UTF-8 UTF-8. Each time you press the Space Bar it will toggle the '*' on or off and you want it to be on.
     * Press Tab key to move the selector to <Ok> and then press Enter
     * If you're in the US, use arrow keys to highlight en_US.UTF-8 to select that as the Default locale for the system environment and then press Enter
     * You should see some messages about generating locales, and then you'll be back to the menu.
