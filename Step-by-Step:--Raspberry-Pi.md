@@ -182,7 +182,17 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 1. At the prompt for "Would you like the I2C kernel module to be loaded by default?" prompt select <Yes> and then press Enter
 1. At the <Ok> prompt press Enter
 1. Press Tab to select <Finish> and then press Enter
-1. At the "Would you like to reboot now?" prompt select <Yes> and then press Enter. Your Pi will automatically reboot.
+1. At the "Would you like to reboot now?" prompt select <No> and then press Enter
+1. Edit the /etc/modules file and add the following line at the end if it's not already there (edit the file using `sudo nano /etc/modules` or `sudo vi /etc/modules`):
+    * `i2c-dev`
+    * After adding this line, save the file and exit the editor
+1. Reboot the Pi:
+    * `sudo reboot`
+1. After reboot is finished, log back into the Pi.
+1. Verify the i2c interface is present:
+    * `sudo i2cdetect -l` (that is lower-case L, not the digit 1)
+    * You should see something like this:
+        * `i2c-1   i2c   3f804000.i2c   I2C adapter`
 
 ***
 
