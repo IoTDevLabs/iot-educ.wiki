@@ -307,7 +307,7 @@ The current GrovePi installation programs assume you're installing under /home/p
 
 1. You can test the GrovePi+ using a Grove LED module:
     * Connect Grove LED module (e.g. red or green) to port D4 on the GrovePi+ using a Grove cable.
-    * `cd /home/pi/Desktop/GrovePi/Software/Python
+    * `cd /home/pi/Desktop/GrovePi/Software/Python`
     * `sudo python grove_led_blink.py`
     * If the LED blinks on and off your GrovePi+ install installed and working.
     * Press Control-C on the keyboard to stop the blink program.
