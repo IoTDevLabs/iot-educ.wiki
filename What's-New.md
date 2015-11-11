@@ -8,6 +8,6 @@
 
 ## Pi Land
 
-* Pi Land now has a Units attribute for each data slot. This allows you put the units label in a separate field.
+* [Pi Land](http://piland.socialdevices.io) now has a Units attribute for each data slot. This allows you put the units label in a separate field.
 * Pi Land now has an extended read function that reads all the fields of a data slot and returns then in JSON format. This is useful for more complex programs that use the data.
 * Pi Land now has a "Download Data Snapshot in CSV Format" command in each data room. Whenever you click it, a contents of that room will be downloaded to your computer in CSV file format. CSV files can easily be opened and viewed in a spreadsheet program such as Excel.
