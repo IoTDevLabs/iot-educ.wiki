@@ -132,8 +132,8 @@ When you enter commands, you should see a command prompt `pi@raspberrypi ~ $` on
     * Select Change Timezone and then press Enter
     * Scroll through the menus to select your timezone, e.g. US > Eastern
     * After the timezone is set you'll be returned to the main menu
-    * Press Tab key until <Finish> is highlighted, then press Enter to exit the configuration menu
-    * Select <Yes> at the "Would you like to reboot now?" message
+    * Press Tab key until `<Finish>` is highlighted, then press Enter to exit the configuration menu
+    * Select `<Yes>` at the "Would you like to reboot now?" message
     * The Pi should start rebooting and you'll be disconnected from your ssh connection
 1. Give the Pi 30-45 seconds to reboot. During the reboot you should see a flashing light on the Pi indicating disk activity. When the reboot is done it should stop flashing.
 
