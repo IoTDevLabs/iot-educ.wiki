@@ -125,12 +125,12 @@ When you enter commands, you should see a command prompt `pi@raspberrypi ~ $` on
     * Arrow down and eventually you should see a line with `[*]` showing: en_GB.UTF-8 UTF-8
     * If you're in the US, use your down arrow key to put the cursor on en_US.UTF-8 UTF-8
     * Press the Space Bar to make `[*]` appear next to en_US.UTF-8 UTF-8. Each time you press the Space Bar it will toggle the '*' on or off and you want it to be on.
-    * Press Tab key to move the selector to <Ok> and then press Enter
+    * Press Tab key to move the selector to `<Ok>` and then press Enter
     * If you're in the US, use arrow keys to highlight en_US.UTF-8 to select that as the Default locale for the system environment and then press Enter
     * You should see some messages about generating locales, and then you'll be back to the menu.
     * Select Internationalisation Options and then press Enter
     * Select Change Timezone and then press Enter
-    * Scroll through the menus to select your timezone, e.g. US > Eastern
+    * Scroll through the menus to select your timezone, e.g. `US > Eastern`
     * After the timezone is set you'll be returned to the main menu
     * Press Tab key until `<Finish>` is highlighted, then press Enter to exit the configuration menu
     * Select `<Yes>` at the "Would you like to reboot now?" message
@@ -179,12 +179,12 @@ This is an optional step that will be automatically performed when you install t
 1. `sudo raspi-config`
 1. Select Advanced Options and then press Enter
 1. Select I2C and press Enter
-1. Press Tab key to select <Yes> and then press enter
+1. Press Tab key to select `<Yes>` and then press enter
 1. At the <Ok> prompt press Enter
 1. At the prompt for "Would you like the I2C kernel module to be loaded by default?" prompt select <Yes> and then press Enter
 1. At the <Ok> prompt press Enter
-1. Press Tab to select <Finish> and then press Enter
-1. At the "Would you like to reboot now?" prompt select <No> and then press Enter
+1. Press Tab to select `<Finish>` and then press Enter
+1. At the "Would you like to reboot now?" prompt select `<No>` and then press Enter
 1. Edit the /etc/modules file and add the following line at the end if it's not already there (edit the file using `sudo nano /etc/modules` or `sudo vi /etc/modules`):
     * `i2c-dev`
     * After adding this line, save the file and exit the editor
