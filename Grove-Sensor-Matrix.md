@@ -6,6 +6,7 @@ Grove is a system of modular sensors and actuators made by [Seeed](http://www.se
 
 Grove Model | Temperature | Humidity | Pressure | Altitude | Part No. | Interface
 ---|---|---|---|---|---|---
+[Temperature & Humidity Sensor (HDC1000)](http://www.seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-HDC1000-p-2535.html) | Yes | Yes | | | 101020087 | I2C
 [Temperature & Humidity Sensor (High-Accuracy & Mini)](http://www.seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-HighAccuracy-Mini-p-1921.html) | Yes | Yes | | | 101020074 | I2C
 [Temperature & Humidity Sensor Pro](http://www.seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-Pro-p-838.html) | Yes | Yes | | | 101020019 | 1 wire digital
 [Barometer Sensor (BMP180)](http://www.seeedstudio.com/depot/Grove-Barometer-Sensor-BMP180-p-1840.html) | Yes | | Yes | | 101020072 | I2C
@@ -36,7 +37,7 @@ Grove Model | Type | Part No. | Interface
 [3-Axis Digital Accelerometer (+/-400g)](http://www.seeedstudio.com/depot/Grove-3Axis-Digital-Accelerometer400g-p-1897.html) | 3-axis linear accelerometer | 101020071 | I2C
 [3-Axis Digital Accelerometer (+/-16g)](http://www.seeedstudio.com/depot/Grove-3Axis-Digital-Accelerometer16g-p-1156.html) | 3-axis accelerometer | 101020054 | I2C
 [Piezo Vibration Sensor](http://www.seeedstudio.com/depot/Grove-Piezo-Vibration-Sensor-p-1411.html) | Vibration, Movement | 101020031 | 1 wire analog
-[Collision Sensor](http://www.seeedstudio.com/depot/Grove-Collision-Sensor-p-1132.html) | Detect Simple Collisions | 101020005 | 
+[Collision Sensor](http://www.seeedstudio.com/depot/Grove-Collision-Sensor-p-1132.html) | Detect Simple Collisions | 101020005 | 1 wire digital
 [Single Axis Analog Gyro]() | 1-axis angular velocity | 101020053 | 1 wire analog
 
 
@@ -44,6 +45,8 @@ Grove Model | Type | Part No. | Interface
 
 Grove Model | Type | Part No. | Interface
 ---|---|---|---
+[Moisture Sensor](http://www.seeedstudio.com/depot/Grove-Moisture-Sensor-p-955.html) | Soil Conductivity | 101020008 | 1 wire analog
+[Soil Moisture & Temperature Sensor](http://www.seeedstudio.com/depot/Soil-Moisture-Temperature-Sensor-p-1356.html) | SHT1x | 314010012 | 2-wire serial
 
 ### Gas Sensors
 
