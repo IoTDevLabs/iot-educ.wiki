@@ -39,6 +39,12 @@ Each time you run the 'grove-dht11-piland.py' (described in step 15) or 'grove-d
 
 You can modify your copy of the software programs to change the Pi Land room and slot numbers where the data is written to Pi Land on the Internet.
 
-## Data Discussion
+## Testing
 
-(add)
+To test your sensor, perform the following:
+
+1. Complete the Assembly Instructions above.
+1. Run your Python program on the Pi.
+1. View your data room in the Pi Land room you are using.
+1. Blow on the sensor and verify that the temperature and humidity values in the Pi Land room increase.
+1. Stop blowing on the sensor and the temperature and humidity values should eventually decrease back to where they started.
