@@ -365,6 +365,20 @@ This steps connects a push button to your Pi and interfaces your button presses 
 
 ***
 
+### 16. Interface Grove DHT22 Temperature & Humidity Sensor to Pi Land
+
+1. Connect Grove DHT22 temperature & humidity sensor to port D7 on the GrovePi+ using a Grove cable.
+2. Log into your Pi.
+1. `cd /home/pi/iot-educ/rpi`
+1. The program defaults are room 404 and slots 22 and 23. If you want to change these, edit the file `grove-dht22-piland.py` and change them to something different.
+1. `sudo python grove-dht22-piland.py`
+1. View the live data room by web browsing to [Pi Land Room 404](http://piland.socialdevices.io/404/display). If you changed your program to a different room then go to that room instead.
+1. Watch Slots 22 and 23 in the data room. Temperature should be in slot 22 and humidity in slot 23.
+1. Blow on the DHT22 sensor and you should see the temperature and/or humidity rise and fall.
+1. Press Control-C on the keyboard to stop the program.
+
+***
+
 To be added:
 
 * Additional sensors and actuators
