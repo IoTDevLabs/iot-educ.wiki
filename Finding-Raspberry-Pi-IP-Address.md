@@ -12,7 +12,7 @@ There are several ways to find a Pi's IP address (see note 1):
 
 3. If you have a Mac connected to the same network as the Pi, you can use the program "nmap" to scan the computers on the network. Macs don't have nmap installed by default, so this program may not be available to you. To use nmap, first you have to determine the IP address and netmask of your Mac. You can use the 'ifconfig' command to do this. It will show all of the network adapters on your Mac and the IP address and netmask for each one. 'en0' is usually the Ethernet jack on your Mac and 'en1' is usually the WiFi interface on your Mac, but this could be a little different on your computer. If your Mac's network address was 192.168.1.107 and the netmask was 0xffffff00, the nmap scanning command would be 'nmap -v -sn 192.168.1.0/24'.
 
-4. If you're able to temporarily connect to your Pi using a keyboard and monitor directly attached to the Pi, or a Pi serial cable, you can log into the Pi and find its IP address using the following shell command: `hostname -I`
+4. If you're able to temporarily connect to your Pi using a keyboard and monitor directly attached to the Pi, or a Pi serial cable, you can log into the Pi and find its IP address using the following shell command: `hostname -I` If you have both WiFi and Ethernet connected to your Pi, you can run the command `ip addr show` to show the details about both network connections.
 
 5. If you have access to your WiFi or Network router, you can go into the router's administration screen and look in the "DHCP address table" or "DHCP lease table" to find the Pi and its IP address. Access to the router is usually restricted to network administrators, so this may not be an option for you.
 
