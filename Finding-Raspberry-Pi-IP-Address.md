@@ -1,4 +1,4 @@
-When you connect a Raspberry Pi to a network using WiFi or a LAN cable, it will usually get an IP address assigned to it automatically by the network. The automatic assignment can can change from day-to-day, so each time you start up a Pi you need to find out its IP address that day.
+When you connect a Raspberry Pi to a network using WiFi or a LAN cable, it will usually get an IP address assigned to it automatically by the network. The automatic assignment can event change from day-to-day, so each time you start up a Pi you need to find out its IP address that day.
 
 An IP address is a series of four numbers separated by dots, for example: 192.168.1.113 or 10.0.13.220
 
