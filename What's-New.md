@@ -8,7 +8,7 @@
 
 ## Pi Land
 
-* Added incrementing button counter to the Grove Pi Land example program. Each time the button is pressed the button counter value in Pi Land will increment by 1.
+* Added incrementing button counter to the Grove Button Pi Land example program (iot-educ/rpi/grove-button-piland.py). Each time the button is pressed the button counter value in Pi Land is incremented by 1.
 * [Pi Land](http://piland.socialdevices.io) now has an 'incr' operator that makes it easy to increment a data value by 1. This is handy for counting events. See the [API](http://piland.socialdevices.io/how) page for details.
 * [Pi Land](http://piland.socialdevices.io) now has a Units attribute for each data slot. This allows you put the units label in a separate field.
 * Pi Land now has an extended read function that reads all the fields of a data slot and returns then in JSON format. This is useful for more complex programs that use the data.
