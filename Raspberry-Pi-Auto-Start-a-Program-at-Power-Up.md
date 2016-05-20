@@ -21,7 +21,9 @@ cpu-temp-piland.py
 
 Issue this command:
 
-`pwd`
+```
+pwd
+```
 
 It displays:
 
@@ -33,13 +35,17 @@ The full path to the file is the output of `pwd` followed by `/` and then the fi
 
 Issue this command to change into the /etc directory:
 
-`cd /etc`
+```
+cd /etc
+```
 
 Next you'll edit a file named "rc.local" located within the /etc directory. You can edit using the 'nano' editor. In this example we want to automatically run the program "/home/pi/iot-educ/rpi/cpu-temp-piland.py" whenever the Pi powers up.
 
 Issue this command:
 
-`sudo nano rc.local`
+```
+sudo nano rc.local
+```
 
 Use the arrow key to go lower in the file and type in the following lines directly above the `exit 0` line at the end. Be careful to add these lines exactly as shown, right above the `exit 0` line.
 
@@ -123,5 +129,5 @@ Now save the file and exit the editor.
 
 Now when your Raspberry Pi boots up it should automatically start the /home/pi/iot-educ/cpu-temp-piland.py program.
 
-To stop the Pi from automatically running the program, edit the /etc/rc.local file again and delete or comment out the lines you added. The comment character is `#` at the beginning of the line. Be sure to save any changes you make to the file.
+To stop the Pi from automatically running the program, edit the /etc/rc.local file again and delete or comment out the lines you added. The comment character is `#` placed at the beginning of the line. Be sure to save any changes you make to the file.
 
