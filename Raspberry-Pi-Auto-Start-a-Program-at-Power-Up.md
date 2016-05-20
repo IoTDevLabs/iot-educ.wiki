@@ -56,7 +56,7 @@ Use the arrow key to go lower in the file and type in the following lines direct
 MYFILE="/home/pi/iot-educ/rpi/cpu-temp-piland.py"
 
 if [ -f $MYFILE ]; then
-  sudo python $MYFILE
+  sudo python $MYFILE &
 fi
 
 ####################################################
@@ -117,7 +117,7 @@ fi
 MYFILE="/home/pi/iot-educ/rpi/cpu-temp-piland.py"
 
 if [ -f $MYFILE ]; then
-  sudo python $MYFILE
+  sudo python $MYFILE &
 fi
 
 ####################################################
