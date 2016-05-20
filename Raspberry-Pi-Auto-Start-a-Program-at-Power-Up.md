@@ -1,4 +1,4 @@
-### How To Set up Raspberry Pi to Automatically Start a Program When the Pi is Powered Up
+### How To Set up Raspberry Pi to Automatically Run a Program When the Pi is Powered Up
 
 There are several ways to do this and here we'll cover the simplest method.
 
