@@ -2,7 +2,7 @@
 
 There are several ways to do this and here we'll cover the simplest method.
 
-# Steps
+### Steps
 
 Log into the Pi through a keyboard or over the network using ssh.
 
