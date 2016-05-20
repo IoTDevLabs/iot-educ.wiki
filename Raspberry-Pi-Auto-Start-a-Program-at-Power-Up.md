@@ -131,3 +131,5 @@ Now when your Raspberry Pi boots up it should automatically start the /home/pi/i
 
 To stop the Pi from automatically running the program, edit the /etc/rc.local file again and delete or comment out the lines you added. The comment character is `#` placed at the beginning of the line. Be sure to save any changes you make to the file.
 
+The main difference in running your program is that it will have a different program filename and possibly have a different path. Follow the same steps to figure out the full path to your file and then use that in the /etc/rc.local file.
+
