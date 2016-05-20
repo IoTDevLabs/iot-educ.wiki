@@ -15,7 +15,7 @@ cd iot-educ/rpi
 ls cpu-temp-piland.py
 ```
 
-It displays:
+It displays the name of the file:
 
 cpu-temp-piland.py
 
@@ -25,11 +25,11 @@ Issue this command:
 pwd
 ```
 
-It displays:
+It displays the directory where the file is located:
 
 /home/pi/iot-educ/rpi
 
-The full path to the file is the output of `pwd` followed by `/` and then the filename. So in this example the full path to the file would be:
+In this example the `cpu-temp-piland.py` file is located in the `/home/pi/iot-educ/rpi` directory, so the full path to the file would be the directory name followed by a slash and then the filename, like this:
 
 /home/pi/iot-educ/rpi/cpu-temp-piland.py
 
@@ -129,7 +129,7 @@ Now save the file and exit the editor.
 
 Now when your Raspberry Pi boots up it should automatically start the /home/pi/iot-educ/cpu-temp-piland.py program.
 
-To stop the Pi from automatically running the program, edit the /etc/rc.local file again and delete or comment out the lines you added. The comment character is `#` placed at the beginning of the line. Be sure to save any changes you make to the file.
+To stop the Pi from automatically running the program, edit the /etc/rc.local file again and delete or comment out the lines you added. The comment character is `#` placed at the beginning of each line to be commented out. Be sure to save any changes you make to the file.
 
-The main difference in running your program is that you will use your own program filename (including the full path) instead of the example. Follow the same steps to figure out the full path to your file and then use that in the MYFILE line in the /etc/rc.local file.
+The main difference between this example and running your own program is that you will use your own program filename (including the full path) instead of the example. Follow the same steps to figure out the full path to your file and then use that in the MYFILE line in the /etc/rc.local file.
 
