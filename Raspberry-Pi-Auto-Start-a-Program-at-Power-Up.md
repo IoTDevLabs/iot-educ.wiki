@@ -56,7 +56,7 @@ Use the arrow key to go lower in the file and type in the following lines direct
 MYFILE="/home/pi/iot-educ/rpi/cpu-temp-piland.py"
 
 if [ -f $MYFILE ]; then
-  sudo python $MYFILE &
+  python $MYFILE &
 fi
 
 ####################################################
@@ -117,7 +117,7 @@ fi
 MYFILE="/home/pi/iot-educ/rpi/cpu-temp-piland.py"
 
 if [ -f $MYFILE ]; then
-  sudo python $MYFILE &
+  python $MYFILE &
 fi
 
 ####################################################
@@ -132,4 +132,22 @@ Now when your Raspberry Pi boots up it should automatically start the /home/pi/i
 To stop the Pi from automatically running the program, edit the /etc/rc.local file again and delete or comment out the lines you added. The comment character is `#` placed at the beginning of each line to be commented out. Be sure to save any changes you make to the file.
 
 The main difference between this example and running your own program is that you will use your own program filename (including the full path) instead of the example. Follow the same steps to figure out the full path to your file and then use that in the MYFILE line in the /etc/rc.local file.
+
+### Special Note
+
+On some Raspberry Pies it has been found that you need to add a delay before starting your program. Do this by adding an additional statement `sleep 10` before the line that runs your $MYFILE program.
+
+```
+####################################################
+# Automatically start the program named in MYFILE
+
+MYFILE="/home/pi/iot-educ/rpi/cpu-temp-piland.py"
+
+if [ -f $MYFILE ]; then
+  sleep 10
+  python $MYFILE &
+fi
+
+####################################################
+```
 
