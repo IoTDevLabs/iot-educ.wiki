@@ -10,7 +10,7 @@
 | D7 | Digital | DHT22 Temp/Humid | | Pi, Edison, Galileo |
 | D8 | Digital | DHT11 Temp/Humid | | Pi, Edison, Galileo |
 | A0 | Analog | Temperature | Moisture | Pi, Edison, Galileo |
-| A1 | Analog | Light | | Pi, Edison, Galileo |
+| A1 | Analog | Light | Vibration | Pi, Edison, Galileo |
 | A2 | Analog | Rotary | | Pi, Edison, Galileo |
 | A3 | Analog | |  | Edison, Galileo |
 | I2C | Bus | RGB-LCD | | Pi, Edison, Galileo |
