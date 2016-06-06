@@ -15,4 +15,10 @@
 | A3 | Analog | |  | Edison, Galileo |
 | I2C | Bus | RGB-LCD | | Pi, Edison, Galileo |
 | I2C | Bus | BMP180 Temp/Pressure | | Pi, Edison, Galileo |
-| I2C | Bus | Digital Light | | Pi, Edison, Galileo |
+| I2C | Bus | Digital Light | 3-Axis Digital Accelerometer | Pi, Edison, Galileo |
+| I2C | Bus | | | Edison, Galileo |
+
+### Notes
+
+1. This is the standardized way we connect Grove sensor and actuator components that are used in the template programs. You can move components to different ports of the same type (digital, analog, I2C) as long as you also make the corresponding changes to the programs.
+1. The I2C ports are interchangeable; any I2C socket can be used for any I2C component.
