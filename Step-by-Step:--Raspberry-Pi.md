@@ -170,9 +170,7 @@ This optional step updates the firmware in your Raspberry Pi. The firmware is lo
 
 ### 8. (optional) Enable Raspberry Pi I2C Bus
 
-This step enables the I2C bus on the Pi, which is used to connect to external sensors. I2C is a type of data communications interface that the Pi uses to talk to attached sensors.
-
-This is an optional step that will be automatically performed when you install the GrovePi+ software. If you will be installing GrovePi+ you can skip this step.
+This step enables the I2C bus on the Pi, which is used to connect to external sensors. I2C is a type of data communications interface that the Pi uses to talk to attached sensors. This is an optional step that will be automatically performed when you install the GrovePi+ software, so if you will be installing GrovePi+ you can skip this step.
 
 1. Log into the Pi.
 1. `sudo apt-get install i2c-tools python-smbus`
@@ -270,11 +268,6 @@ The current GrovePi installation programs assume you're installing under /home/p
 1. `pwd`
     * Current directory should be /home/pi
     * If not, change to your home directory with this command: `cd /home/pi`
-1. `mkdir Desktop`
-    * This creates a subdirectory named 'Desktop' if it doesn't already exist.
-1. `cd /home/pi/Desktop`
-1. `pwd`
-    * Current directory should show as /home/pi/Desktop
 1. `git clone https://github.com/DexterInd/GrovePi`
 1. `cd GrovePi/Script`
 1. `sudo chmod +x install.sh`
@@ -293,7 +286,7 @@ The current GrovePi installation programs assume you're installing under /home/p
 1. Log into your Pi.
 1. Issue the following command to verify the GrovePi+ is detected:
     * `sudo i2cdetect -y 1` (that is the digit 1)
-1. You should see the following output. The 04 indicates the GrovePi+ is connected and responding.
+1. You should see the following output. The 04 in row 00 column 4 indicates the GrovePi+ is connected and responding. You may also see numbers in other rows and columns.
 
              0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
         00:          -- 04 -- -- -- -- -- -- -- -- -- -- -- 
@@ -306,11 +299,14 @@ The current GrovePi installation programs assume you're installing under /home/p
         70: -- -- -- -- -- -- -- --
 
 1. You can test the GrovePi+ using a Grove LED module:
-    * Connect Grove LED module (e.g. red or green) to port D4 on the GrovePi+ using a Grove cable.
-    * `cd /home/pi/Desktop/GrovePi/Software/Python`
+    * Connect Grove LED (e.g. red or green LED) to port D4 on the GrovePi+ using a Grove cable.
+    * `cd /home/pi/GrovePi/Software/Python`
     * `sudo python grove_led_blink.py`
     * If the LED blinks on and off your GrovePi+ install installed and working.
     * Press Control-C on the keyboard to stop the blink program.
+1. Now install the GrovePi+ library so it can be used from anywhere on the Pi:
+    * `cd /home/pi/GrovePi/Software/Python`
+    * `sudo python setup.py install`
 
 ***
 
