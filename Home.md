@@ -1,15 +1,12 @@
-# **IoT & Education: A Global City Teams Challenge Project**
+# IoT Education & Workforce Development
 
-This is where we store source code and documents that project participants can use.
+### A Global City Teams Challenge Initiative
 
-The GitHub site is broken down into two components:
+This is the Wiki section of the GitHub site, which is where we store documentation. Each document is called a "Wiki Page" and is viewable directly in your browser.
 
-* [Code Repository](https://github.com/IoTDevLabs/iot-educ) - where source code is kept, such as Python programs and bash scripts
-* [Wiki Pages](https://github.com/IoTDevLabs/iot-educ/wiki#pages) - where descriptive information is kept, such as a list of reference books
+See the [What's New](https://github.com/IoTDevLabs/iot-educ/wiki/What's-New) page to find out about the most recent additions.
 
----
-
-## Wiki Pages
+## Wiki Pages (Documents)
 
 ### Project Description
 
