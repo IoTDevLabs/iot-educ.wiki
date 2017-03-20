@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Bringing Internet of Things Know-How to High School Students
+## IoT Education & Workforce Development
 
 ### How do I participate in this project?
 
