@@ -1,5 +1,6 @@
 # IoT Education & Workforce Development
-**An initiative for the NIST Global City Teams Challenge.**
+
+### A Global City Teams Challenge Initiative
 
 Today’s students will be the ones who are designing the smart cities and communities of tomorrow. Likewise, today's workforce is increasingly being asked to use "smart city" technologies in their work environments.
 
