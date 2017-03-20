@@ -11,6 +11,7 @@ See the [What's New](https://github.com/IoTDevLabs/iot-educ/wiki/What's-New) pag
 ### Project Description
 
 * [Project Description](https://github.com/IoTDevLabs/iot-educ/wiki/Project-Description)
+* [Frequently Asked Questions (FAQ)](https://github.com/IoTDevLabs/iot-educ/wiki/Frequently-Asked-Questions-(FAQ))
 
 ### IoT Dev Kit Templates
 
