@@ -208,11 +208,11 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 
 ***
 
-### 10. Load the IoT & Education Source Code
+### 10. Load the IoT Education Source Code
 
 1. Log into your Pi.
 1. Display your current directory using the `pwd` command. It should say /home/pi and then is the "home directory" for the 'pi' user account on your Pi. This is where you'll be placing programs that you'll be working with.
-1. Clone the IoT & Education github site using this command:
+1. Clone the IoT Education github site using this command:
     * `git clone https://github.com/IoTDevLabs/iot-educ.git`
     * You should see a message saying Cloning into 'iot-educ'
 1. List files in your home directory by typing the `ls` command. You should see two directories:
@@ -234,9 +234,9 @@ This step enables the I2C bus on the Pi, which is used to connect to external se
 
 ***
 
-### 11. Run Your First IoT & Education Program
+### 11. Run Your First IoT Education Program
 
-The IoT & Education programs are a series of software programs that interface with various sensors and actuators. The programs can easily be modified, combined and remixed in different ways for your own sensor designs. Many of the programs also interface with [Pi Land](http://piland.socialdevices.io/) which is a real-time data bulletin board where live sensor data can be posted and viewed through a web browser.
+The IoT Education programs are a series of software programs that interface with various sensors and actuators. The programs can easily be modified, combined and remixed in different ways for your own sensor designs. Many of the programs also interface with [Pi Land](http://piland.socialdevices.io/) which is a real-time data bulletin board where live sensor data can be posted and viewed through a web browser.
 
 1. Log into your Pi.
 1. Change to the program source code directory using this command:
